@@ -1,6 +1,6 @@
 # Chặng 2 · Đo và dựng dashboard
 
-Bộ metric (Bước 1)
+## Bộ metric (Bước 1)
 
 | # | Metric                                                         | Định nghĩa                                                                                                                     | Tính từ file và cột nào                                 | Output hay outcome | Vì sao chọn                                                                           |
 | - | -------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | ------------------ | --------------------------------------------------------------------------------------- |
@@ -76,17 +76,17 @@ Chọn ngẫu nhiên (`random_state=7`) 10 cặp, đọc từng dòng trong `04_
 
 ## Đối chiếu với AI (Bước 4)
 
-> Phần này cần **mỗi bạn tự hỏi một công cụ AI khác** (ChatGPT/Gemini…) bằng đúng câu hỏi và dán nguyên câu trả lời. Dưới đây là câu trả lời "ngây thơ" điển hình mà AI dễ đưa ra khi chỉ đọc data thô, để đối chiếu trước.
+> Công cụ: **Claude Opus 5.5 (Claude Code)**, đưa thư mục `data/` và hỏi thẳng hai câu dưới, không gợi ý luật lọc hay đơn vị đếm. AI tự viết code đọc CSV và trả lời. Các con số dưới đây đã chạy lại trên data gốc để kiểm (`04_video_events.csv`: 10.082 `video_opened`, 2.264 `video_ended`; `05_tutor_chat.csv`: 2.213 tin, 299 mã học viên; `01_learners.csv`: 2.115 tài khoản).
 
 **Câu hỏi 1:** "Bao nhiêu % người học xem hết video?"
 
-- Câu trả lời của AI (dán nguyên): *(dán vào đây)*. Câu trả lời thường gặp: "Số `video_ended` / số `video_opened` = 22,5%".
+- Câu trả lời của AI (nguyên văn): "Có 10.082 sự kiện `video_opened` và 2.264 sự kiện `video_ended`, nên tỷ lệ xem hết là 2.264 / 10.082 ≈ **22,5%**. Nếu tính theo người: 214 / 594 người có mở video từng có `video_ended` ≈ **36,0%**." 
 - Số của chúng tôi: **33,6% người** (584 người có mở video) / **41,2% cặp người×video**.
-- Khác ở đâu: AI đếm theo **lần mở** (mở lại để xem tiếp bị tính thành lượt bỏ dở), dùng `video_ended` (sinh ra được khi tua tới cuối), không lọc TK test, không gộp đoạn trùng, mẫu số "người học" lẫn "lượt". Bên chúng tôi đúng hơn theo tiêu chí "người học đã thật sự phát gần hết nội dung", đã kiểm tay 10/10.
+- Khác ở đâu: AI đếm theo **lần mở** (mở lại để xem tiếp bị tính thành lượt bỏ dở), dùng `video_ended` (sinh ra được khi tua tới cuối), không lọc TK test, không gộp đoạn trùng, mẫu số "người học" lẫn "lượt". Bản theo người (36,0%) gần số của chúng tôi nhưng vẫn cao hơn 2,4 điểm vì gồm TK `dev`/`labcoach` và người chỉ tua tới cuối. Bên chúng tôi đúng hơn theo tiêu chí "người học đã thật sự phát gần hết nội dung", đã kiểm tay 10/10.
 
 **Câu hỏi 2:** "Bao nhiêu % người học dùng trợ giảng AI?"
 
-- Câu trả lời của AI: *(dán vào đây)*. Câu trả lời thường gặp: "299 / 2.115 tài khoản = 14,1%".
+- Câu trả lời của AI (nguyên văn): "File `05_tutor_chat.csv` có 2.213 tin từ 299 học viên khác nhau; trên tổng 2.115 tài khoản trong `01_learners.csv`, tỷ lệ dùng trợ giảng AI là 299 / 2.115 ≈ **14,1%**." 
 - Số của chúng tôi: **29,8%** người hoạt động (175/588) tự viết ≥1 tin, không tính tin bấm nút; nếu tính cả tin bấm nút là 34,9%.
 - Khác ở đâu: AI chia cho mọi tài khoản (67% chưa từng mở app), tính cả TK dev và tin bấm nút, lấy chat từ 16/09 nhưng mẫu số không theo cùng khoảng.
 

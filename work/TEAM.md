@@ -2,8 +2,8 @@
 
 | | Họ tên | GitHub |
 |---|---|---|
-| Người 1 | Trần Hữu Tài (2A202603944) | |
-| Người 2 | Đồng Văn Quyến (2A202603769) | |
+| Người 1 | Trần Hữu Tài (2A202603944) | taitran04work |
+| Người 2 | Đồng Văn Quyến (2A202603769) | dvq2609 |
 
 ## Ai làm phần nào
 

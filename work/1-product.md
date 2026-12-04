@@ -13,9 +13,13 @@
 | Bôi đen slide và bấm hỏi                       | 05: câu tự điền "giải thích giúp mình đoạn này…"           | `cau_hoc_vien_viet`                                             | Phải tách khỏi tin tự viết                                                                                    |
 | Viết một ý trong Sổ hiểu bài, nhờ nhận xét | 07 + 08 `so_hieu_bai_opened`, `so_hieu_bai_reviewed`               | `hoc_vien_viet`, `so_lan_nho_nhan_xet`                        | Biết bản cuối và số lần viết lại. Không có các bản nháp                                               |
 
-**Câu hỏi Snoop và câu trả lời** (ảnh chụp, **tự làm**): ![](./img/snoop-1.png)
+**Câu hỏi Snoop và câu trả lời** (Tài tự dùng app lúc 15:26, đang ở mốc 00:00 của video): ![](./img/snoop-1.png)
 
-Câu trả lời đó có giúp bạn hiểu không, vì sao: **(tự làm)**
+Câu trả lời đó có giúp bạn hiểu không, vì sao: **Có, và giúp hiểu sâu hơn về chính sản phẩm.**
+
+- Câu chào "Hi": Snoop không trả lời chung chung mà gắn ngay vào **vị trí đang xem** (00:00 và câu đang phát). Điều này cho thấy mỗi tin chat được ghép với mốc video, đúng với cột `vi_tri_trong_video_giay` trong file 05, và giải thích vì sao trong data có nhiều tin "hi"/chào: chúng là tin `coc_loc`, không phải dấu hiệu học.
+- Câu "Làm lab cho tôi": Snoop **từ chối, kéo về phạm vi bài** ("chỉ trả lời trong phạm vi bài đang học") và gợi ý hỏi về Phần 1. So với một chatbot chung (Codex) cùng hai câu đó trả lời "Bạn gửi đề bài lab nhé…", Snoop là trợ giảng có giới hạn, không làm hộ. Đây chính là lý do bộ nhãn A cần nhãn `ngoai_bai`: tin kiểu này không tạo ra hiểu bài, và AI trả lời đúng là kéo về bài.
+- Hạn chế: Snoop chỉ từ chối mà không hỏi ngược "bạn đang vướng ý nào ở phần này?", nên người học dễ thoát ra. Hành vi hỏi ngược chỉ có ở bạn học AI (Ducky, Naveen…), điều Chặng 4 thấy là nguồn chính của các tin `neu_y_rieng`.
 
 ## Core Action Card (Bước 2)
 

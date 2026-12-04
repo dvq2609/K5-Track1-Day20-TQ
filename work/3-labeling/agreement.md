@@ -7,7 +7,7 @@ Nhãn tay: **Trần Hữu Tài gắn tin 1–15, Đồng Văn Quyến gắn tin 
 | Người 1 với người 2 (trước khi chốt) | không đo được: hai người chia đôi phiếu, không có tin nào cả hai cùng gắn | – |
 | Model (prompt v1) với nhãn chốt | 30/30 | 100% |
 | Model (prompt v2) với nhãn chốt, 15 tin sau (16–30) | 13/15 | 87% |
-| Model (prompt v2) với nhãn chốt, cả 30 tin | 28/30 | 93.3% |
+| Model (prompt v2) với nhãn chốt, cả 30 tin | 28/30 | 93,3% |
 
 **Lưu ý khi bảo vệ:** v1 khớp 100% là quá cao, không đáng tin. Nhãn tay được làm sau khi đã xem nhãn tham khảo của AI (`THAM_KHAO_nhan_AI_30_tin.md`), nên rất có thể đã bị nhãn AI dẫn dắt (anchoring). Con số này **không** chứng minh model tốt. Để đo thật, cần một người gắn lại mù cả 30 tin mà không xem nhãn AI.
 
